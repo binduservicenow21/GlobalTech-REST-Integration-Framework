@@ -151,6 +151,9 @@ Screenshots demonstrating successful requests and error handling:
   . HTTP 404 – Not Found
   . HTTP 409 – Conflict
   . HTTP 500 – Server Error
+
+  # Solution Architecture
+  The following diagram illustrates the GlobalTech REST Integration Framework architecture, including authentication,    outbound REST communication, field mapping, retry processing, integration logging, and analytics monitoring.
 # Project Outcome
 Developed and tested a reusable REST Integration Framework that supports secure inbound and outbound integrations, centralized transaction monitoring, 
 dynamic field mapping, retry processing and error categorization.
