@@ -136,6 +136,21 @@ Successfully tested OAuth-based employee integration between two ServiceNow PDI 
  10. Retry Processing
  11. Platform Analytics
  12. Debugging and Troubleshooting
+
+# Project Screenshots
+  # Platform Analytics Dashboard
+OAuth Outbound Integration – HTTP 201
+Employee Record Received
+ # Integration Logs
+Screenshots demonstrating successful requests and error handling:
+
+  . HTTP 201 – Success
+  . HTTP 400 – Bad Request
+  . HTTP 401 – Unauthorized
+  . HTTP 403 – Forbidden
+  . HTTP 404 – Not Found
+  . HTTP 409 – Conflict
+  . HTTP 500 – Server Error
 # Project Outcome
 Developed and tested a reusable REST Integration Framework that supports secure inbound and outbound integrations, centralized transaction monitoring, 
 dynamic field mapping, retry processing and error categorization.
