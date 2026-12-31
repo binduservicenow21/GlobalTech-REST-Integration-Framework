@@ -152,6 +152,14 @@ Screenshots demonstrating successful requests and error handling:
   . HTTP 409 – Conflict
   . HTTP 500 – Server Error
 
+ # Testing and Validation
+   The framework was tested across authentication, REST communication, field mapping, retry processing, error handling, and      end-to-end employee data transfer.
+
+# For detailed results, see:
+
+ Test Cases
+ Testing Summary
+
   # Solution Architecture
   The following diagram illustrates the GlobalTech REST Integration Framework architecture, including authentication,    outbound REST communication, field mapping, retry processing, integration logging, and analytics monitoring.
 # Project Outcome
