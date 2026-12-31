@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="1a190d75c38d1750ba9c3342b4013174" sys_domain="global" table="x_78515_rest_int_0_credential_profile" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>profile_name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 18:14:59</sys_created_on>
+            <sys_id>52194d75c38d1750ba9c3342b4013113</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 18:14:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>authentication_type</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 18:14:59</sys_created_on>
+            <sys_id>5e194d75c38d1750ba9c3342b4013113</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 18:14:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>credential_alias</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 18:14:59</sys_created_on>
+            <sys_id>1a194d75c38d1750ba9c3342b4013114</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 18:14:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 18:14:59</sys_created_on>
+            <sys_id>d2194d75c38d1750ba9c3342b4013115</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 18:14:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 18:14:59</sys_created_on>
+            <sys_id>9e194d75c38d1750ba9c3342b4013115</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 18:14:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>basic_auth_profile</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 19:27:58</sys_created_on>
+            <sys_id>abc9d1f1c3015750ba9c3342b40131bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 19:27:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>oauth_entity_profile</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:12:01</sys_created_on>
+            <sys_id>a8208f5ac3c15b50ba9c3342b401312c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_78515_rest_int_0_credential_profile" sys_domain="global" view="Default view">1a190d75c38d1750ba9c3342b4013174</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:12:01</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_78515_rest_int_0_credential_profile</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 18:14:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1a190d75c38d1750ba9c3342b4013174</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_78515_rest_int_0_credential_profile</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+            <sys_update_name>sys_ui_section_1a190d75c38d1750ba9c3342b4013174</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 18:14:59</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

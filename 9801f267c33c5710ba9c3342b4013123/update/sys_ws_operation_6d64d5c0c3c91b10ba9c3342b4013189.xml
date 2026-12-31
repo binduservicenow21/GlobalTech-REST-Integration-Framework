@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl>b972ddccc3891b10ba9c3342b40131a8</enforce_acl>
+        <http_method>POST</http_method>
+        <name>Employee Inbound Resource</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+    var startTime = new Date().getTime();
+var transactionId = gs.generateGUID();
+var integrationCode = 'EMP_IN_001';
+
+var payload = request.body.data;
+
+function writeIntegrationLog(statusCode, responseBody, errorMessage) {
+try {
+var config = new GlideRecord(
+'x_78515_rest_int_0_integration_configuration'
+);
+
+config.addQuery('integration_code', integrationCode);
+config.query();
+
+var configSysId = '';
+if (config.next()) {
+configSysId = config.getUniqueValue();
+}
+
+var log = new GlideRecord(
+'x_78515_rest_int_0_integration_log'
+);
+
+log.initialize();
+log.setValue('direction', 'inbound');
+log.setValue('transaction_id', transactionId);
+log.setValue('http_status_code', statusCode);
+log.setValue(
+'transaction_status',
+(statusCode >= 200 && statusCode < 300)
+? 'success' : 'failed'
+);
+log.setValue('retry_count', 0);
+log.setValue(
+'execution_time',
+new Date().getTime() - startTime
+);
+log.setValue(
+'request_payload',
+JSON.stringify(payload || {})
+);
+log.setValue(
+'response_payload',
+JSON.stringify(responseBody)
+);
+log.setValue('error_message', errorMessage || '');
+
+if (configSysId) {
+log.setValue(
+'integration_configuration',
+configSysId
+);
+}
+
+log.insert();
+
+} catch (logError) {
+gs.error(
+'Inbound integration logging failed. Transaction: ' +
+transactionId
+);
+}
+}
+
+function sendResponse(statusCode, body, errorMessage) {
+response.setStatus(statusCode);
+response.setBody(body);
+
+writeIntegrationLog(
+statusCode,
+body,
+errorMessage
+);
+}
+
+try {
+
+// Validate required fields
+if (!payload ||
+!payload.employee_id ||
+!payload.first_name ||
+!payload.last_name ||
+!payload.email ||
+!payload.department) {
+
+sendResponse(400, {
+success: false,
+message: 'Missing required employee fields',
+transaction_id: transactionId
+}, 'Missing required employee fields');
+
+return;
+}
+
+// Validate email
+var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if (!emailRegex.test(payload.email)) {
+
+sendResponse(400, {
+success: false,
+message: 'Invalid email address',
+transaction_id: transactionId
+}, 'Invalid email address');
+
+return;
+}
+
+// Check duplicate employee ID
+var emp = new GlideRecord(
+'x_78515_rest_int_0_employee'
+);
+
+emp.addQuery('employee_id', payload.employee_id);
+emp.query();
+
+if (emp.next()) {
+
+sendResponse(409, {
+success: false,
+message: 'Employee ID already exists',
+transaction_id: transactionId
+}, 'Duplicate employee ID');
+
+return;
+}
+
+// Create employee
+emp.initialize();
+emp.setValue('employee_id', payload.employee_id);
+emp.setValue('first_name', payload.first_name);
+emp.setValue('last_name', payload.last_name);
+emp.setValue('email', payload.email);
+emp.setValue('department', payload.department);
+emp.setValue('active', true);
+
+var employeeSysId = emp.insert();
+
+if (!employeeSysId) {
+throw 'Employee record insertion failed';
+}
+
+sendResponse(201, {
+success: true,
+message: 'Employee created successfully',
+employee_id: payload.employee_id,
+employee_sys_id: employeeSysId,
+transaction_id: transactionId
+}, '');
+
+} catch (ex) {
+
+gs.error(
+'Inbound Employee API failed. Transaction: ' +
+transactionId
+);
+
+sendResponse(500, {
+success: false,
+message: 'Internal server error',
+transaction_id: transactionId
+}, 'Internal server error');
+
+}
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_78515_rest_int_0/globaltech_inbound_integration_api/employees</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/employees</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <support_trailing_slash>false</support_trailing_slash>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 08:36:32</sys_created_on>
+        <sys_id>6d64d5c0c3c91b10ba9c3342b4013189</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Employee Inbound Resource</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>sys_ws_operation_6d64d5c0c3c91b10ba9c3342b4013189</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 18:38:23</sys_updated_on>
+        <web_service_definition display_value="GlobalTech Inbound Integration API">07331540c3c91b10ba9c3342b40131d2</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

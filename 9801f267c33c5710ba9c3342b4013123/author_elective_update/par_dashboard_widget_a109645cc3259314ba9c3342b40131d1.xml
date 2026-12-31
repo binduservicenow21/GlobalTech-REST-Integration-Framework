@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">3f40e05cc3e19314ba9c3342b40131e7</canvas>
+        <component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Integration Log","sourceType":"table","tableOrViewName":"x_78515_rest_int_0_integration_log","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4Xzc4NTE1X3Jlc3RfaW50XzBfaW50ZWdyYXRpb25fbG9nMTc5ODU3NTk0MDE3Mg==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"REST Integration Error Analysis","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4Xzc4NTE1X3Jlc3RfaW50XzBfaW50ZWdyYXRpb25fbG9nMTc5ODU3NTk0MDE3Mg==","id":"ZEdGaWJHVjRYemM0TlRFMVgzSmxjM1JmYVc1MFh6QmZhVzUwWldkeVlYUnBiMjVmYkc5bk1UYzVPRFUzTlRrME1ERTNNZz09MTc5ODU3NTk0MjU1NA==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4Xzc4NTE1X3Jlc3RfaW50XzBfaW50ZWdyYXRpb25fbG9nMTc5ODU3NTk0MDE3Mg==","groupByField":"error_category","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"showTotalValue":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"63ox9a4y","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props>
+        <h>12</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Integration Log","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"},{"comment":"","message":"REST Integration Error Analysis","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:35:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a109645cc3259314ba9c3342b40131d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>par_dashboard_widget_a109645cc3259314ba9c3342b40131d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:35:21</sys_updated_on>
+        <visualization/>
+        <w>12</w>
+        <widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"REST Integration Error Analysis"}</widget_props>
+        <x>36</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</application>
+        <file_path/>
+        <instance_id>dc4983d6eb658bd4e9bbfddacad0cde8</instance_id>
+        <instance_name>dev410400</instance_name>
+        <name>par_dashboard_widget_a109645cc3259314ba9c3342b40131d1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">3f40e05cc3e19314ba9c3342b40131e7</canvas><component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component><component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Integration Log","sourceType":"table","tableOrViewName":"x_78515_rest_int_0_integration_log","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4Xzc4NTE1X3Jlc3RfaW50XzBfaW50ZWdyYXRpb25fbG9nMTc5ODU3NTk0MDE3Mg==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headerTitle":"REST Integration Error Analysis","headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4Xzc4NTE1X3Jlc3RfaW50XzBfaW50ZWdyYXRpb25fbG9nMTc5ODU3NTk0MDE3Mg==","id":"ZEdGaWJHVjRYemM0TlRFMVgzSmxjM1JmYVc1MFh6QmZhVzUwWldkeVlYUnBiMjVmYkc5bk1UYzVPRFUzTlRrME1ERTNNZz09MTc5ODU3NTk0MjU1NA==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4Xzc4NTE1X3Jlc3RfaW50XzBfaW50ZWdyYXRpb25fbG9nMTc5ODU3NTk0MDE3Mg==","groupByField":"error_category","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"filterPerMetric":[],"sortBy":"value","sortByOrder":"desc","trendBy":null,"showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"showTotalValue":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"63ox9a4y","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","refreshFrequency":null,"hideDevSettings":false,"configPropModifiers":{},"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{}}</component_props><h>12</h><name/><required_translations>[{"comment":"","message":"Integration Log","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"},{"comment":"","message":"REST Integration Error Analysis","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.3f40e05cc3e19314ba9c3342b40131e7.a109645cc3259314ba9c3342b40131d1"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-29 20:35:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a109645cc3259314ba9c3342b40131d1</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package><sys_policy/><sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope><sys_update_name>par_dashboard_widget_a109645cc3259314ba9c3342b40131d1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-29 20:35:21</sys_updated_on><visualization/><w>12</w><widget_props>{"filterPerMetric":[],"refreshFrequency":null,"headerTitle":"REST Integration Error Analysis"}</widget_props><x>36</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1779931022</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>d001f267c33c5710ba9c3342b4013129</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:35:21</sys_created_on>
+        <sys_id>ad09645cc3259314ba9c3342b40131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2c383c16b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:35:21</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>6d09645cb32593149bff1ba349b24bd3</update_guid>
+        <update_guid_history>6d09645cb32593149bff1ba349b24bd3:1779931022</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">7fe920dcc3259314ba9c3342b4013171</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-29 20:39:20</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>03fbb118348840e9808220ac735bd1b9</sys_id>
+        <sys_metadata>a109645cc3259314ba9c3342b40131d1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_scope_delete display_value="">04729a08566e49f0822b782b09b69100</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_a109645cc3259314ba9c3342b40131d1</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_a109645cc3259314ba9c3342b40131d1">ad09645cc3259314ba9c3342b40131d4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-29 20:39:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

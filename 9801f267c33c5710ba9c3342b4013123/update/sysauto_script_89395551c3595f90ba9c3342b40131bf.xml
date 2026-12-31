@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>true</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 00:00:00</entered_time>
+        <max_drift/>
+        <name>GlobalTech Integration Retry Processor</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period>1970-01-01 00:01:00</run_period>
+        <run_start>2026-12-20 16:24:05</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>periodically</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[(function executeRetryProcessor() {
+
+gs.info('GLOBALTECH RETRY PROCESSOR STARTED');
+
+var retry = new GlideRecord(
+'x_78515_rest_int_0_integration_retry_queue'
+);
+
+var now = new GlideDateTime();
+
+retry.addQuery('retry_status', 'IN', 'pending,scheduled');
+retry.addQuery('next_retry_time', '<=', now);
+retry.orderBy('next_retry_time');
+retry.setLimit(20);
+retry.query();
+
+gs.info('GT ELIGIBLE RETRIES: ' + retry.getRowCount());
+
+while (retry.next()) {
+
+var retryId = retry.getUniqueValue();
+
+gs.info('GT PROCESSING RETRY: ' + retryId);
+
+try {
+
+retry.setValue('retry_status', 'in_progress');
+retry.update();
+
+var config = new GlideRecord(
+'x_78515_rest_int_0_integration_configuration'
+);
+
+if (!config.get(
+retry.getValue('integration_configuration')
+)) {
+throw new Error('Integration configuration not found.');
+}
+
+var integrationCode =
+config.getValue('integration_code');
+
+var payload = JSON.parse(
+retry.getValue('request_payload')
+);
+
+var outbound = new OutboundRESTUtils();
+
+var result = outbound.sendRequest(
+integrationCode,
+payload
+);
+
+gs.info(
+'GT OUTBOUND RESULT: ' +
+JSON.stringify(result)
+);
+
+if (result && result.success === true) {
+
+retry.setValue('retry_status', 'completed');
+
+} else {
+
+var count = parseInt(
+retry.getValue('retry_count'), 10
+) + 1;
+
+var max = parseInt(
+retry.getValue('maximum_attempts'), 10
+);
+
+retry.setValue('retry_count', count);
+
+retry.setValue(
+'error_message',
+result && result.error_message
+? result.error_message
+: 'Retry request failed'
+);
+
+var httpStatus = result
+? parseInt(result.http_status, 10)
+: 0;
+
+var retryable =
+!httpStatus ||
+httpStatus === 429 ||
+httpStatus >= 500;
+
+if (!retryable || count >= max) {
+
+retry.setValue('retry_status', 'failed');
+
+} else {
+
+var nextRetry = new GlideDateTime();
+nextRetry.addSeconds(60);
+
+retry.setValue(
+'next_retry_time',
+nextRetry
+);
+
+retry.setValue('retry_status', 'scheduled');
+}
+}
+
+} catch (e) {
+
+gs.error(
+'GT RETRY PROCESSOR ERROR: ' + e.message
+);
+
+var currentCount = parseInt(
+retry.getValue('retry_count'), 10
+) + 1;
+
+var maximum = parseInt(
+retry.getValue('maximum_attempts'), 10
+);
+
+retry.setValue('retry_count', currentCount);
+retry.setValue('error_message', e.message);
+
+if (currentCount >= maximum) {
+
+retry.setValue('retry_status', 'failed');
+
+} else {
+
+var retryTime = new GlideDateTime();
+retryTime.addSeconds(60);
+
+retry.setValue('next_retry_time', retryTime);
+retry.setValue('retry_status', 'scheduled');
+}
+
+}
+
+retry.update();
+
+gs.info(
+'GT RETRY FINAL STATUS: ' +
+retry.getValue('retry_status')
+);
+}
+
+gs.info('GLOBALTECH RETRY PROCESSOR FINISHED');
+
+})();
+
+
+
+
+
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-20 16:53:03</sys_created_on>
+        <sys_id>89395551c3595f90ba9c3342b40131bf</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>GlobalTech Integration Retry Processor</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>sysauto_script_89395551c3595f90ba9c3342b40131bf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-22 18:14:43</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

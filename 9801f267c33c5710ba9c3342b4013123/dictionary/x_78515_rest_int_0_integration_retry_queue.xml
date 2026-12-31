@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="cb3f8febc3fc5710ba9c3342b4013186" label="Integration Retry Queue" max_length="40" name="x_78515_rest_int_0_integration_retry_queue" type="collection">
+        <element label="Last Error" max_length="40" name="last_error" type="string"/>
+        <element label="Target Field" max_length="200" name="target_field" type="string"/>
+        <element label="Retry Count" max_length="40" name="retry_count" type="integer"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Request Payload" max_length="4000" name="request_payload" type="string"/>
+        <element choice="1" label="Retry Status" max_length="40" name="retry_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Failed" sequence="4" value="failed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="1" value="scheduled"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="5" value="cancelled"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+            </choice>
+        </element>
+        <element label="Integration Log" max_length="32" name="integration_log" reference="x_78515_rest_int_0_integration_log" type="reference"/>
+        <element label="Maximum Attempts" max_length="40" name="maximum_attempts" type="integer"/>
+        <element label="Integration Configuration" max_length="32" name="integration_configuration" reference="x_78515_rest_int_0_integration_field_mapping" type="reference"/>
+        <element label="Target Table" max_length="100" name="target_table" type="string"/>
+        <element label="Next Retry Time" max_length="40" name="next_retry_time" type="glide_date_time"/>
+        <element choice="1" label="Data Type" max_length="40" name="data_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="String" sequence="0" value="string"/>
+                <element inactive_on_update="false" label="Integer" sequence="1" value="integer"/>
+                <element inactive_on_update="false" label="Reference" sequence="5" value="reference"/>
+                <element inactive_on_update="false" label="Date" sequence="3" value="date"/>
+                <element inactive_on_update="false" label="Date/Time" sequence="4" value="date_time"/>
+                <element inactive_on_update="false" label="Boolean" sequence="2" value="boolean"/>
+                <element inactive_on_update="false" label="JSON" sequence="6" value="json"/>
+            </choice>
+        </element>
+        <element label="Source Field" max_length="100" name="source_field" type="string"/>
+        <index name="index">
+            <element name="integration_configuration"/>
+        </index>
+        <index name="index2">
+            <element name="integration_log"/>
+        </index>
+    </element>
+</database>

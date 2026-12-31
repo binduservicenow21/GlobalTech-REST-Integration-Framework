@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2dc79548c3c91b10ba9c3342b401310a" label="Employee" max_length="40" name="x_78515_rest_int_0_employee" type="collection">
+        <element label="Email" max_length="100" name="email" type="string"/>
+        <element label="First Name" max_length="100" name="first_name" type="string"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Employee ID" max_length="100" name="employee_id" type="string"/>
+        <element label="Last Name" max_length="100" name="last_name" type="string"/>
+        <element label="Department" max_length="50" name="department" type="string"/>
+    </element>
+</database>

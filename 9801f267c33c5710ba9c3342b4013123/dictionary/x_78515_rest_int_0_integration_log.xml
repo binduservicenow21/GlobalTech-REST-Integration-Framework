@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a99a03e3c3fc5710ba9c3342b401318d" label="Integration Log" max_length="40" name="x_78515_rest_int_0_integration_log" type="collection">
+        <element label="Error Category" max_length="100" name="error_category" type="string"/>
+        <element label="Execution Time" max_length="40" name="execution_time" type="integer"/>
+        <element label="Transaction ID" max_length="40" name="transaction_id" type="string"/>
+        <element label="Error Message" max_length="2000" name="error_message" type="string"/>
+        <element choice="1" label="Direction" max_length="40" name="direction" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Outbound" sequence="1" value="outbound"/>
+                <element inactive_on_update="false" label="Inbound" sequence="0" value="inbound"/>
+            </choice>
+        </element>
+        <element label="Integration Configuration" max_length="200" name="integration_configuration" type="string"/>
+        <element label="HTTP Status Code" max_length="40" name="http_status_code" type="integer"/>
+        <element label="Request Payload" max_length="2000" name="request_payload" type="string"/>
+        <element choice="1" label="Transaction Status" max_length="40" name="transaction_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Success" sequence="2" value="success"/>
+                <element inactive_on_update="false" label="Permanently Failed" sequence="5" value="permanently_failed"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Retry Scheduled" sequence="4" value="retry_scheduled"/>
+                <element inactive_on_update="false" label="Failed" sequence="3" value="failed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+            </choice>
+        </element>
+        <element label="Response Payload" max_length="2000" name="response_payload" type="string"/>
+        <element label="Retry Count" max_length="40" name="retry_count" type="integer"/>
+    </element>
+</database>

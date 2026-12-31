@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_78515_rest_int_0.IntegrationRetryUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>IntegrationRetryUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var IntegrationRetryUtils = Class.create();
+IntegrationRetryUtils.prototype = {
+    initialize: function() {
+    },
+
+
+
+
+createRetry: function(configId, payload, errorMessage, maxAttempts) {
+
+var retry = new GlideRecord(
+'x_78515_rest_int_0_integration_retry_queue'
+);
+
+retry.initialize();
+
+retry.setValue('integration_configuration', configId);
+retry.setValue('request_payload', JSON.stringify(payload));
+retry.setValue('retry_count', 0);
+
+retry.setValue('maximum_attempts', parseInt(maxAttempts, 10));
+
+retry.setValue('retry_status', 'pending');
+
+retry.setValue('error_message', errorMessage);
+
+var nextRetry = new GlideDateTime();
+nextRetry.addSeconds(60);
+
+retry.setValue('next_retry_time', nextRetry);
+
+var recordId = retry.insert();
+
+gs.info('Retry record ID: ' + recordId);
+gs.info('Saved status: ' + retry.getValue('retry_status'));
+gs.info('Saved max attempts: ' + retry.getValue('maximum_attempts'));
+
+return recordId;
+},
+
+
+    type: 'IntegrationRetryUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-19 20:41:25</sys_created_on>
+        <sys_id>580ac145c3d9db90ba9c3342b4013118</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>IntegrationRetryUtils</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>sys_script_include_580ac145c3d9db90ba9c3342b4013118</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-20 15:51:17</sys_updated_on>
+    </sys_script_include>
+</record_update>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_headers">
+    <sys_rest_message_headers action="DELETE">
+        <name>Test OAuth GET</name>
+        <rest_message display_value="">5cd48326c301db50ba9c3342b401317a</rest_message>
+        <sys_class_name>sys_rest_message_headers</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 11:13:48</sys_created_on>
+        <sys_id>f4d40fa2c301db50ba9c3342b40131f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test OAuth GET</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>sys_rest_message_headers_f4d40fa2c301db50ba9c3342b40131f8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 11:13:48</sys_updated_on>
+        <value/>
+    </sys_rest_message_headers>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</application>
+        <file_path/>
+        <instance_id>dc4983d6eb658bd4e9bbfddacad0cde8</instance_id>
+        <instance_name>dev410400</instance_name>
+        <name>sys_rest_message_headers_f4d40fa2c301db50ba9c3342b40131f8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_headers"><sys_rest_message_headers action="INSERT_OR_UPDATE"><name>Test OAuth GET</name><rest_message display_value="">5cd48326c301db50ba9c3342b401317a</rest_message><sys_class_name>sys_rest_message_headers</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-12 11:13:48</sys_created_on><sys_id>f4d40fa2c301db50ba9c3342b40131f8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Test OAuth GET</sys_name><sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package><sys_policy/><sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope><sys_update_name>sys_rest_message_headers_f4d40fa2c301db50ba9c3342b40131f8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-12 11:13:48</sys_updated_on><value/></sys_rest_message_headers></record_update>]]></payload>
+        <payload_hash>-794186828</payload_hash>
+        <record_name>Test OAuth GET</record_name>
+        <reverted_from/>
+        <source>d001f267c33c5710ba9c3342b4013129</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 11:13:48</sys_created_on>
+        <sys_id>86754766c301db50ba9c3342b4013101</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a269f589840000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 11:13:48</sys_updated_on>
+        <type>HTTP Headers</type>
+        <update_guid>467547660401db502e0938eb2f0b2300</update_guid>
+        <update_guid_history>467547660401db502e0938eb2f0b2300:-794186828</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 11:16:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_headers">sys_rest_message_headers</sys_db_object>
+        <sys_id>079194c68c614a5aa31c2f4041210be4</sys_id>
+        <sys_metadata>f4d40fa2c301db50ba9c3342b40131f8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test OAuth GET</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_parent display_value="GlobalTech OAuth Outbound Test">5cd48326c301db50ba9c3342b401317a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_scope_delete display_value="">04729a08566e49f0822b782b09b69100</sys_scope_delete>
+        <sys_update_name>sys_rest_message_headers_f4d40fa2c301db50ba9c3342b40131f8</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_headers_f4d40fa2c301db50ba9c3342b40131f8">86754766c301db50ba9c3342b4013101</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 11:16:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

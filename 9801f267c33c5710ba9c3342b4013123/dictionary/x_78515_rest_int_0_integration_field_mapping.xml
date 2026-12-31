@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9eb01fafc3fc5710ba9c3342b4013169" label="Integration Field Mapping" max_length="40" name="x_78515_rest_int_0_integration_field_mapping" type="collection">
+        <element label="Description" max_length="500" name="description" type="string"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Default Value" max_length="200" name="default_value" type="string"/>
+        <element label="Source Field" max_length="100" name="source_field" type="string"/>
+        <element label="Mandatory" max_length="40" name="mandatory" type="boolean"/>
+        <element label="Target Field" max_length="100" name="target_field" type="string"/>
+        <element label="Transformation Script" max_length="4000" name="transformation_script" type="string"/>
+        <element label="Integration Configuration" max_length="32" name="integration_configuration" reference="x_78515_rest_int_0_integration_configuration" type="reference"/>
+        <element choice="1" label="Data Type" max_length="40" name="data_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="String" value="string"/>
+                <element inactive_on_update="false" label="Boolean" value="boolean"/>
+                <element inactive_on_update="false" label="Integer" value="integer"/>
+                <element inactive_on_update="false" label="Reference" value="reference"/>
+                <element inactive_on_update="false" label="Date" value="date"/>
+            </choice>
+        </element>
+        <element label="Target Table" max_length="100" name="target_table" type="string"/>
+        <index name="index">
+            <element name="integration_configuration"/>
+        </index>
+    </element>
+</database>

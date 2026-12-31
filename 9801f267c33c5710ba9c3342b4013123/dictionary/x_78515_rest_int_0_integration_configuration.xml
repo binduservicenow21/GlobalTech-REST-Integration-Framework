@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="873dfeabc37c5710ba9c3342b4013158" label="Integration Configuration" max_length="40" name="x_78515_rest_int_0_integration_configuration" type="collection">
+        <element label="Integration Name" max_length="40" name="integration_name" type="string"/>
+        <element label="Integration Code" max_length="40" name="integration_code" type="string"/>
+        <element choice="1" label="Direction" max_length="40" name="direction" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Outbound" sequence="1" value="outbound"/>
+                <element inactive_on_update="false" label="Inbound" sequence="0" value="inbound"/>
+                <element inactive_on_update="false" label="Both" sequence="2" value="both"/>
+            </choice>
+        </element>
+        <element label="Endpoint URL" max_length="1024" name="endpoint_url" type="url"/>
+        <element label="Credential Profile" max_length="32" name="credential_profile" reference="x_78515_rest_int_0_credential_profile" type="reference"/>
+        <element label="Maximum Retry Attempts" max_length="40" name="maximum_retry_attempts" type="integer"/>
+        <element choice="1" label="HTTP Method" max_length="40" name="http_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="DELETE" sequence="4" value="delete"/>
+                <element inactive_on_update="false" label="PUT" sequence="2" value="put"/>
+                <element inactive_on_update="false" label="GET" sequence="0" value="get"/>
+                <element inactive_on_update="false" label="PATCH" sequence="3" value="patch"/>
+                <element inactive_on_update="false" label="POST" sequence="1" value="post"/>
+            </choice>
+        </element>
+        <element choice="1" label="Authentication Type" max_length="40" name="authentication_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="OAuth 2.0" sequence="1" value="oauth_2_0"/>
+                <element inactive_on_update="false" label="Basic Authentication" sequence="0" value="basic_authentication"/>
+            </choice>
+        </element>
+        <element label="HTTP Method Name" max_length="2000" name="http_method_name" type="string"/>
+        <element label="REST Message Name" max_length="2000" name="rest_message_name" type="string"/>
+        <element label="Timeout" max_length="40" name="timeout" type="integer"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <index name="index">
+            <element name="credential_profile"/>
+        </index>
+    </element>
+</database>

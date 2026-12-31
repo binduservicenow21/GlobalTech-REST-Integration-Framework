@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="INSERT_OR_UPDATE">
+        <name>GlobalTech Basic Auth Profile</name>
+        <password>﷞﷟﷒075359f5c3cd1750ba9c3342b401319e﷬﷔1﷬﷭0C4xsHlEParrsJZtvzZpkg==wCVW3GD-FCkK-0Gfx81DHtH8FsKp9ckR﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 18:59:48</sys_created_on>
+        <sys_id>f2e25db5c3cd1750ba9c3342b40131b1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>GlobalTech Basic Auth Profile</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_f2e25db5c3cd1750ba9c3342b40131b1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 19:14:15</sys_updated_on>
+        <username>testuser</username>
+    </sys_auth_profile_basic>
+</record_update>

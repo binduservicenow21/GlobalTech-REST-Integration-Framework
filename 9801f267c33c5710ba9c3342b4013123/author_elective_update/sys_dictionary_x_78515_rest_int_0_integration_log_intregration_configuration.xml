@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="intregration_configuration" table="x_78515_rest_int_0_integration_log">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation/>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label>Integration Configuration</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>intregration_configuration</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="Reference">reference</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <name>x_78515_rest_int_0_integration_log</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_78515_rest_int_0_integration_configuration">x_78515_rest_int_0_integration_configuration</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 04:13:12</sys_created_on>
+        <sys_id>11ee8fabc3fc5710ba9c3342b40131e7</sys_id>
+        <sys_name>Integration Configuration</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>sys_dictionary_x_78515_rest_int_0_integration_log_intregration_configuration</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 04:17:24</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</application>
+        <file_path/>
+        <instance_id>dc4983d6eb658bd4e9bbfddacad0cde8</instance_id>
+        <instance_name>dev410400</instance_name>
+        <name>sys_dictionary_x_78515_rest_int_0_integration_log_intregration_configuration</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="intregration_configuration" table="x_78515_rest_int_0_integration_log"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Integration Configuration</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>intregration_configuration</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Reference">reference</internal_type><mandatory>false</mandatory><max_length>32</max_length><name>x_78515_rest_int_0_integration_log</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference display_value="" name="x_78515_rest_int_0_integration_configuration">x_78515_rest_int_0_integration_configuration</reference><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 04:13:12</sys_created_on><sys_id>11ee8fabc3fc5710ba9c3342b40131e7</sys_id><sys_name>Integration Configuration</sys_name><sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package><sys_policy/><sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope><sys_update_name>sys_dictionary_x_78515_rest_int_0_integration_log_intregration_configuration</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-04 04:17:24</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>786378740</payload_hash>
+        <record_name>Integration Log.Integration Configuration</record_name>
+        <reverted_from/>
+        <source>d001f267c33c5710ba9c3342b4013129</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 04:17:25</sys_created_on>
+        <sys_id>20791484c3051b10ba9c3342b401316e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a23f4572b00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 04:17:25</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>ec7914846d051b1070f0c5ad27394b6c</update_guid>
+        <update_guid_history>ec7914846d051b1070f0c5ad27394b6c:786378740,c2ee43eb4dfc571018646e7fb7dffd5b:599536247,a9eecfab80fc57107d0c6805f79f017b:144251266</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 04:18:45</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>5fbade041eeb4036a2c4088a787861c1</sys_id>
+        <sys_metadata>11ee8fabc3fc5710ba9c3342b40131e7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Integration Configuration</sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_parent display_value="Integration Log">a99a03e3c3fc5710ba9c3342b401318d</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_scope_delete display_value="">04729a08566e49f0822b782b09b69100</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_78515_rest_int_0_integration_log_intregration_configuration</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_78515_rest_int_0_integration_log_intregration_configuration">20791484c3051b10ba9c3342b401316e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 04:18:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

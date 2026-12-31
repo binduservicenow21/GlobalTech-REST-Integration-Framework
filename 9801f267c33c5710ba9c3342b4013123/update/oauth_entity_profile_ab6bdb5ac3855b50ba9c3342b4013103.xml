@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="oauth_entity_profile">
+    <oauth_entity_profile action="INSERT_OR_UPDATE">
+        <audience/>
+        <default>true</default>
+        <grant_type>client_credentials</grant_type>
+        <jwt_provider/>
+        <name>GlobalTech Outbound OAuth Provider </name>
+        <oauth_entity display_value="GlobalTech Outbound OAuth Provider">0672839ec3c15b50ba9c3342b40131a6</oauth_entity>
+        <oauth_resources/>
+        <requested_token_type/>
+        <saml2_assertion_producer/>
+        <sys_class_name>oauth_entity_profile</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 18:11:16</sys_created_on>
+        <sys_id>ab6bdb5ac3855b50ba9c3342b4013103</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>GlobalTech Outbound OAuth Provider </sys_name>
+        <sys_package display_value="REST Integration Framework" source="x_78515_rest_int_0">9801f267c33c5710ba9c3342b4013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="REST Integration Framework">9801f267c33c5710ba9c3342b4013123</sys_scope>
+        <sys_update_name>oauth_entity_profile_ab6bdb5ac3855b50ba9c3342b4013103</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 11:31:26</sys_updated_on>
+        <token_source>oauth_profile</token_source>
+        <token_source_profile/>
+    </oauth_entity_profile>
+</record_update>
